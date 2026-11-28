@@ -1,0 +1,11 @@
+git config --- global user. galla reddy pranay
+  git config--- global user. gallareddypranay96@gmail.com
+  # create distroy and move into it
+  mkdir my-project 
+  cd my-project
+  git init
+git git ststus
+git add *
+git log 
+git commit -m "reddypranay new msg"
+  
